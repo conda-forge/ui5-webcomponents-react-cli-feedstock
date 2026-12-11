@@ -1,5 +1,5 @@
 context:
-  version: "2.29.0"
+  version: "2.29.1"
 
 package:
   name: ui5-webcomponents-react-cli
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://registry.npmjs.org/@ui5/webcomponents-react-cli/-/webcomponents-react-cli-${{ version }}.tgz
-  sha256: 115c6f090dcf58832d4bd04282423f5a6781104f0702c639d97a8c4bff874ef2
+  sha256: 293f3fb0c4060646a688e58d1421c70bdab64e69507695c3d41afa3c6d8fc684
 
 build:
   number: 0
